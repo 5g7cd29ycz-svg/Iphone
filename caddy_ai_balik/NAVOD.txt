@@ -1,0 +1,31 @@
+NÁVOD – výměna Passatu za Caddy pomocí AI
+==========================================
+
+1_klipy/
+  cast_A_0-9s.mp4   – 1. polovina (9,7 s): auto vyjíždí ze sněhu + záběr zezadu
+  cast_B_9-17s.mp4  – 2. polovina (7,2 s): z boku, zepředu, zezadu
+  zaber_1..5.mp4    – jednotlivé záběry zvlášť (když nástroj zvládne i krátké klipy
+                      nebo když jeden záběr nevyjde a chceš ho zkusit znovu)
+  Klipy jsou bez zvuku a bez černých pruhů (16:9). Zvuk a pruhy dám zpátky já.
+
+2_fotky_caddy/
+  vsechny_uhly_koláž.jpg – všechny úhly v jednom obrázku (nahraj jako referenci)
+  zaber_X_...jpg         – fotka ze stejného úhlu jako záběr X
+
+POSTUP
+1. Otevři nástroj (CapturesAI Car Swap, Clippie Object Swap, Media.io Object
+   Replacement nebo Higgsfield).
+2. Nahraj cast_A_0-9s.mp4 + koláž (případně i fotky zaber_1 a zaber_2).
+3. Vlož prompt níže, vygeneruj. Totéž udělej s cast_B_9-17s.mp4
+   (fotky zaber_3, 4, 5).
+4. Výsledky mi pošli, spojím je s původní hudbou a černými pruhy.
+
+PROMPT (anglicky, AI mu rozumí líp):
+Replace the black VW Passat with the white VW Caddy Maxi van from the reference
+images. Keep the exact same camera motion, snow, drift, lighting and background.
+The van is white with a green side sticker that says "MILUJEME DOBRÉ JÍDLO",
+black steel wheels, black front bumper and a Czech license plate "2TT 2500".
+Only replace the car, change nothing else.
+
+TIP: AI často zkomolí text a SPZ. Když nápis nebo SPZ nebudou sedět, pošli
+mi to i tak – špatné místo můžu zakrýt nebo ten záběr nahradit fotkou.
